@@ -1,6 +1,6 @@
 metric,r_value,python_value,match,notes
-raw_row_count,,,,
-raw_column_count,,,,
-filtered_row_count,,,,
-number_of_groups,,,,
-rounded_summary_values,,,,
+raw_row_count,,105626
+raw_column_count,,18
+filtered_row_count,6,4
+number_of_groups,2,2
+rounded_summary_values,,,

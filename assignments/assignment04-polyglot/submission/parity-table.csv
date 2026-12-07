@@ -1,0 +1,6 @@
+metric,r_value,python_value,match,notes
+raw_row_count,105626,105626,TRUE,"Both languages read all 105626 NHANES records."
+raw_column_count,18,18,TRUE,"Both languages read 18 columns."
+filtered_row_count,6,4,FALSE,"R has 6 filtered summary rows, Python has 4 filtered summary rows."
+number_of_groups,2,2,TRUE,"Both languages produce IncomeGroup and Gender."
+rounded_summary_values,"High Income (>3.5)|Female|11743|25.7|7.51; High Income (>3.5)|Male|12095|26.1|6.81; Low Income (<1.3)|Female|16548|26.0|8.65; Low Income (<1.3)|Male|14847|24.0|7.17; Middle Income|Female|16432|26.4|8.2; Middle Income|Male|15982|25.5|7.22","High Income (>3.5)|Female|11743|25.7|7.51; High Income (>3.5)|Male|12095|26.1|6.81; Low Income (<1.3)|Female|16548|26.0|8.65; Low Income (<1.3)|Male|14847|24.0|7.17; Middle Income|Female|16432|26.4|8.2; Middle Income|Male|15982|25.5|7.22",TRUE,"All groups and rounded BMI summary values match."
