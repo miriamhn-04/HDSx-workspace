@@ -4,3 +4,4 @@
 # After editing this list, regenerate it with the command at its top.
 pandas
 jupyter
+ipykernel
