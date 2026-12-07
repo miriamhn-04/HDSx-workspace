@@ -16,6 +16,7 @@ r_summary <- nhanes |>
   ) |>
   arrange(IncomeGroup, Gender)
 ```
+
 ```{r}
 
 r_summary
@@ -23,14 +24,14 @@ r_summary
 summarise_mean_sd <- function(data, value, group1, group2) {
   data |>
     filter(!is.na({{ value }}), !is.na({{ group1 }}), !is.na({{ group2 }})) |>
-    group_by({{ group1 }}, {{ group2 }}) |>
+    dplyr::group_by({{ group1 }}, {{ group2 }}) |>
     summarise(
       n = n(),
       mean_value = round(mean({{ value }}), 2),
       sd_value = round(sd({{ value }}), 2),
       .groups = "drop"
     ) |>
-    arrange({{ group1 }}, {{ group2 }})
+    arrange({{group1}}, {{group2}})
 }
 
 r_function_summary <- summarise_mean_sd(nhanes, BMI, IncomeGroup, Gender)
